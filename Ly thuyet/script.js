@@ -62,3 +62,6 @@ itemChangeElement.classList.toggle("item");
 
 
 itemChangeElement.style.color = "blue";
+
+itemChangeElement.parentElement.lastElementChild;
+
